@@ -10,9 +10,6 @@
 ###
 
 - 🏦 Currently: **Junior Specialist, GenAI Center of Excellence @ PASHA Bank**
-- 🔭 Building production AI systems — LLM pipelines, RAG, computer vision, and OCR — that turn unstructured data into business-ready output
-- 🐍 Previously: **Python Backend Developer @ EPAM**, shipped FastAPI services on Kubernetes/MongoDB and an end-to-end LLM analysis pipeline on EPAM DIAL
-- ⚡ Featured build: a multi-modal document AI system (YOLO + PaddleOCR + Gemini Vision) turning drilling report PDFs into queryable SQL data with a TAG-style chatbot
 - 🧪 Started in chemical & materials engineering, pivoted hard into AI/ML — still shows up in how I approach messy real-world data
 - 📫 Reach me: **ruslanhesenov510@gmail.com** · [LinkedIn](https://linkedin.com/in/r4s1an)
 
